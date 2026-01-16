@@ -1,0 +1,26 @@
+pipe: "PIPE-0"
+type: "foundational"
+status: "executed"
+executionMode: "human"
+executedBy: "repository author"
+timestamp: "2026-01-16T19:30:00+0530"
+
+inputs:
+  - "Repository initialization"
+  - "Governance definition"
+
+outputs:
+  - "README.md"
+  - ".gitignore"
+  - "prompts/PIPE-0/prompt.pvmd"
+  - "runs/.gitkeep"
+  - "schemas/.gitkeep"
+  - "tools/.gitkeep"
+
+evidence:
+  - "Git commit: PIPE-0: establish prompt-as-code governance"
+
+notes: |
+  PIPE-0 is a bootstrap governance step.
+  No AI model was invoked.
+  Execution is represented by repository state + commit.
