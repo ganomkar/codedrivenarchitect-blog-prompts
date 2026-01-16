@@ -8,6 +8,7 @@ This repository manages blog development through Prompt-as-Code. All prompts, th
 
 Prompt-as-Code treats prompts as first-class engineering artifacts:
 
+- Prompts are stored as YAML files (YAML-PVMD format)
 - Prompts are versioned, reviewed, and committed like code
 - Every execution is logged with inputs, outputs, and metadata
 - No prompt runs without committing its artifacts

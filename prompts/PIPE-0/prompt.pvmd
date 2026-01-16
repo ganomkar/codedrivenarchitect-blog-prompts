@@ -1,77 +1,78 @@
----
 version: "0.1"
-title: "PIPE-0: Foundation Setup for codedrivenarchitect-blog-prompts"
+pipe: "PIPE-0"
+title: "Foundation Setup for codedrivenarchitect-blog-prompts"
 source: "Amazon Q"
 createdAt: "2026-01-16T12:36:16Z"
-tags: ["foundation", "repository-structure", "PIPE-0"]
+tags:
+- foundation
+- repository-structure
+- PIPE-0
+
+agent:
 assistant: "kiro-cli"
 author: "codedrivenarchitect"
----
 
-## user
+intent: "Define initial prompt-as-code repository structure and foundational documentation only."
 
-You are acting as a Staff+ Software Architect with 30 years of experience designing deterministic engineering systems.
+constraints:
+- "Keep everything minimal, explicit, and deterministic."
+- "Do NOT add any blog code, infrastructure code, or sample prompts."
+- "This step is foundational only; no PIPE logic beyond structure."
 
-I am creating a new GitHub repository named codedrivenarchitect-blog-prompts to manage my blog development using Prompt-as-Code.
+requirements:
+folders:
+- "prompts/"
+- "runs/"
+- "schemas/"
+- "tools/"
+readme_sections:
+- "Purpose of this repository"
+- "What Prompt-as-Code means in this project"
+- "PIPE concepts (PIPE-0, PIPE-1, ...)"
+- "How prompts are organized"
+- "How runs are logged"
+- "Rules for determinism (no prompt execution without committing artifacts)"
+gitignore_rules:
+- "Ignore OS/editor files"
+- "Ignore temporary artifacts"
+- "Do NOT ignore prompts or run outputs"
+outputs_expected:
+- "Exact folder tree"
+- "Full contents of README.md"
+- "Full contents of .gitignore"
 
-Your task is to define the initial repository structure and foundational documentation only.
+prompt:
+user: |
+You are acting as a Staff+ Software Architect with 30 years of experience
+designing deterministic engineering systems.
 
-Requirements
+    I am creating a new GitHub repository named codedrivenarchitect-blog-prompts
+    to manage my blog development using Prompt-as-Code.
 
-Create the following top-level folders:
+    Your task is to define the initial repository structure and foundational
+    documentation only.
 
-prompts/ — stores all PIPE prompt definitions (one folder per PIPE)
+    Requirements:
+    - Create folders: prompts/, runs/, schemas/, tools/
+    - Create README.md with sections:
+      * Purpose of this repository
+      * What "Prompt-as-Code" means in this project
+      * Explanation of PIPE concepts (PIPE-0, PIPE-1, etc.)
+      * How prompts are organized
+      * How executions ("runs") are logged
+      * Rules for determinism (no prompt execution without committing artifacts)
+    - Create .gitignore:
+      * Ignore OS/editor files
+      * Ignore temporary artifacts
+      * Do NOT ignore prompts or run outputs
+    - Provide:
+      * Exact folder tree
+      * Full README.md
+      * Full .gitignore
 
-runs/ — stores execution records for prompt runs (inputs, outputs, manifests)
+    Output format:
+    - Folder tree
+    - README.md
+    - .gitignore
 
-schemas/ — stores schemas for prompt files and run manifests
-
-tools/ — helper scripts for checksums, run initialization, validation
-
-Create a README.md with the following sections:
-
-Purpose of this repository
-
-What "Prompt-as-Code" means in this project
-
-Explanation of PIPE concepts (PIPE-0, PIPE-1, etc.)
-
-How prompts are organized
-
-How executions ("runs") are logged
-
-Rules for determinism (no prompt execution without committing artifacts)
-
-Create a .gitignore suitable for a prompts repository:
-
-Ignore OS/editor files
-
-Ignore temporary artifacts
-
-Do NOT ignore prompts or run outputs
-
-Provide:
-
-The exact folder tree
-
-Full contents of README.md
-
-Full contents of .gitignore
-
-Constraints
-
-Keep everything minimal, explicit, and deterministic
-
-Do NOT add any blog code, infrastructure code, or sample prompts yet
-
-This step is foundational only; no PIPE logic beyond structure
-
-Output Format
-
-Start with the folder tree
-
-Then provide README.md
-
-Then provide .gitignore
-
-The output must be ready to copy-paste and commit without modification. store this prompt also as md file
+    The output must be ready to copy-paste and commit without modification.
