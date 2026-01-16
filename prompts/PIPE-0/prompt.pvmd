@@ -1,0 +1,77 @@
+---
+version: "0.1"
+title: "PIPE-0: Foundation Setup for codedrivenarchitect-blog-prompts"
+source: "Amazon Q"
+createdAt: "2026-01-16T12:36:16Z"
+tags: ["foundation", "repository-structure", "PIPE-0"]
+assistant: "kiro-cli"
+author: "codedrivenarchitect"
+---
+
+## user
+
+You are acting as a Staff+ Software Architect with 30 years of experience designing deterministic engineering systems.
+
+I am creating a new GitHub repository named codedrivenarchitect-blog-prompts to manage my blog development using Prompt-as-Code.
+
+Your task is to define the initial repository structure and foundational documentation only.
+
+Requirements
+
+Create the following top-level folders:
+
+prompts/ — stores all PIPE prompt definitions (one folder per PIPE)
+
+runs/ — stores execution records for prompt runs (inputs, outputs, manifests)
+
+schemas/ — stores schemas for prompt files and run manifests
+
+tools/ — helper scripts for checksums, run initialization, validation
+
+Create a README.md with the following sections:
+
+Purpose of this repository
+
+What "Prompt-as-Code" means in this project
+
+Explanation of PIPE concepts (PIPE-0, PIPE-1, etc.)
+
+How prompts are organized
+
+How executions ("runs") are logged
+
+Rules for determinism (no prompt execution without committing artifacts)
+
+Create a .gitignore suitable for a prompts repository:
+
+Ignore OS/editor files
+
+Ignore temporary artifacts
+
+Do NOT ignore prompts or run outputs
+
+Provide:
+
+The exact folder tree
+
+Full contents of README.md
+
+Full contents of .gitignore
+
+Constraints
+
+Keep everything minimal, explicit, and deterministic
+
+Do NOT add any blog code, infrastructure code, or sample prompts yet
+
+This step is foundational only; no PIPE logic beyond structure
+
+Output Format
+
+Start with the folder tree
+
+Then provide README.md
+
+Then provide .gitignore
+
+The output must be ready to copy-paste and commit without modification. store this prompt also as md file
